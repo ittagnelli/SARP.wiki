@@ -1,15 +1,15 @@
 # Inizializziamo il DB con prisma
 
-Il database di SARP si basa su SQLite che genera un file .db che contiene tutto il nostro db.
+Il database di SARP si basa su SQLite che genera un file .db contenente tutto il nostro db.
 
 Ovviamente questo file non viene tracciato da git perchè potrebbero esserci dei problemi se vengono eseguite delle modifche allo schema o vengono immessi dati scorretti, per questa ragione ogni volta che cloniamo il progetto per la prima volta dobbiamo generare il file .db con l'aiuto di prisma.
 
 ```bash
 npm i # Installiamo le dipendenze
-prisma migrate dev --name init  # Creaiamo una migrazione del nostro DB, ossia il file .db aggiornato con l'ultimo schema presente su git
+prisma db push # Creiamo il file .db
 ```
 
-Quindi installiamo tutte le dipendenze che ci servono per far funzionare il DB e creare la migrazione poi con prisma creiamo la migrazione(più informazioni [qui](https://www.prisma.io/docs/concepts/components/prisma-migrate/get-started))
+Quindi installiamo tutte le dipendenze che ci servono per far funzionare il DB e creaiamo il file .db(più informazioni [qui](https://www.prisma.io/docs/concepts/components/prisma-migrate/db-push))
 
 Ora che abbiamo il nostro DB aggiornato dobbiamo riempirlo con degli utenti.
 
