@@ -17,4 +17,4 @@ Ora se stiamo usando Linux come OS dobbiamo impostare un credential helper in mo
 git config --global credential.helper store
 ```
 
-Se state usando Windows questa operazione viene fatta in automatico al primo push
+Se state usando Windows questa operazione verrà fatta in automatico al primo push
