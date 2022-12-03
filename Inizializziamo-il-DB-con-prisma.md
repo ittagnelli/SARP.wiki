@@ -16,16 +16,12 @@ Ora che abbiamo il nostro DB aggiornato dobbiamo riempirlo con degli utenti.
 Quindi creaimo dei tipi di utente e dei ruoli attraverso il seguente comando:
 
 ```bash
-node tests/fill_role.js
+node tests/fill_DB.js
 ```
 
-Questo comando crea 3 ruoli: "Studente", "Professore", "Tutor aziendale" e 2 tipi di utente: "Utente", "Amministratore".
+Questo comando crea 3 tipi di utente: "STUDENTE", "DOCENTE", "PRESIDE" e 3 ruoli: "ADMIN", "READER", "WRITER".
 
-Ora che abbiamo dei ruoli e dei tipi da assegnare ai nostri utenti dobbiamo riempire il DB di utenti creati casualmente, usiamo il seguente comando:
-
-```bash
-node tests/fill_user.js
-```
+Lo script crea anche 20 utenti con nomi e cognomi scelti casualmente.
 
 Se vogliamo avere una sicurezza in più possiamo aprire prisma studio che ci permette di vedere il contenuto delle tabelle nel DB, per farlo facciamo il seguente comando: 
 
