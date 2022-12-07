@@ -1,6 +1,6 @@
 In questa sezione della wiki puoi trovare tutti i test di sicurezza a cui viene sottoposta SARP
 
-### Lista dei test: 
+### Lista dei test
 
 * [XSS (Cross Site Scripting)](https://cwe.mitre.org/data/definitions/79.html)
 * [Directory Traversal](https://cwe.mitre.org/data/definitions/22.html)
