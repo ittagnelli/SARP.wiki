@@ -9,5 +9,8 @@ In questa sezione della wiki puoi trovare tutti i test di sicurezza a cui viene 
 * RFI (Remote File Inclusion)
 
 
+### Tool utilizzati
+
+
 
 
