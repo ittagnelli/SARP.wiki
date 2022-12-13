@@ -4,7 +4,7 @@ In questa wiki puoi trovare un'introduzione generale al progetto SARP(Scuola Agn
 
 # Passi per iniziare a sviluppare su SARP
 
-## Installazione dipendenze
+##1 Installazione dipendenze
 
 Per questo progetto sarà necessario aver installato git, nodejs ed SQLite.
 
@@ -13,29 +13,22 @@ Installa i tool con i seguenti comandi, in funzione del tuo  OS:
 Ubuntu:
 
 ```bash
-sudo apt install git sqlite3
-curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash - 
-sudo apt-get install -y nodejs
+sudo apt install git sqlite3 curl
+wget -O /tmp/node18.tar.xz https://nodejs.org/dist/v18.12.1/node-v18.12.1-linux-x64.tar.xz
+tar xJvf /tmp/node18.tar.xz -C /tmp
+sudo cp -Rv /tmp/node-v18.12.1-linux-x64/* /usr/
+sudo npm i -g npm@latest
 ```
- oppure 
 
-Fedora:
+Se tutto è andato bene dovreste avere installato node e npm.
+Verificate con il seguente comando
 
 ```bash
-sudo dnf install git sqlite3 nodejs
-```
+node --version //v18.12.1 o simile
+npm --version // 9.2.0 o simile
 
-oppure 
 
-Arch: 
-
-```bash
-sudo pacman -Sy git sqlite3 nodejs
-```
-
-ahimè oppure: 
-
-Windows 11:
+ahimè oppure Windows 11:
 
 ```powershell
 winget install -e --id OpenJS.NodeJS
@@ -43,13 +36,42 @@ winget install -e --id Git.Git
 ```
 SQLite lo potete scaricare da [qui](https://www.sqlite.org/2022/sqlite-tools-win32-x86-3400000.zip)
 
-Per iniziare clonate la repository ed installata le dipendenze del progetto con il seguente comando:
+##2 Clone del repository SARP
+
+Per iniziare clona il repository ed installa le dipendenze del progetto con il seguente comando:
 
 ```bash
 git clone https://github.com/ittagnelli/SARP.git # Clona la repo in SARP
 cd SARP
 npm i # Installa le dipendenze
 ```
+
+##3 Creazione del DB
+
+Crea il DB (solo la prima volta che fai il clone del repository), con il seguente comando
+
+```bash
+npx prisma db push
+```
+
+##4 Creazione utenti e ruoli nel DB
+
+E' necessario creare alcuni utenti nel DB e la tabella dei ruoli.
+Per far ciò puoi usare uno script scpecifico ed eseguire il seguente comando
+
+```bash
+node tests/fill_DB.js
+```
+
+##5 Aggiungi il tuo account al DB
+
+Per poter effettuare il login con il tuo account istituzionale è necessario aggiungere il tuo utente al DB.
+Esegui il seguente comando
+
+```bash
+
+```
+
 
 Ora che avete clonato la repo, l'ambiente è configurato correttamente e tutte le dipendenze sono installate, potete iniziare a sviluppare.
 Nella barra a lato ci sono tutte le sezioni della wiki per iniziare a capire la struttura del progetto.
