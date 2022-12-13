@@ -4,7 +4,7 @@ In questa wiki puoi trovare un'introduzione generale al progetto SARP(Scuola Agn
 
 # Passi per iniziare a sviluppare su SARP
 
-##1 Installazione dipendenze
+## 1 Installazione dipendenze
 
 Per questo progetto sarà necessario aver installato git, nodejs ed SQLite.
 
@@ -36,7 +36,7 @@ winget install -e --id Git.Git
 ```
 SQLite lo potete scaricare da [qui](https://www.sqlite.org/2022/sqlite-tools-win32-x86-3400000.zip)
 
-##2 Clone del repository SARP
+## 2 Clone del repository SARP
 
 Per iniziare clona il repository ed installa le dipendenze del progetto con il seguente comando:
 
@@ -46,7 +46,7 @@ cd SARP
 npm i # Installa le dipendenze
 ```
 
-##3 Creazione del DB
+## 3 Creazione del DB
 
 Crea il DB (solo la prima volta che fai il clone del repository), con il seguente comando
 
@@ -54,7 +54,7 @@ Crea il DB (solo la prima volta che fai il clone del repository), con il seguent
 npx prisma db push
 ```
 
-##4 Creazione utenti e ruoli nel DB
+## 4 Creazione utenti e ruoli nel DB
 
 E' necessario creare alcuni utenti nel DB e la tabella dei ruoli.
 Per far ciò puoi usare uno script scpecifico ed eseguire il seguente comando
@@ -63,7 +63,7 @@ Per far ciò puoi usare uno script scpecifico ed eseguire il seguente comando
 node tests/fill_DB.js
 ```
 
-##5 Aggiungi il tuo account al DB
+## 5 Aggiungi il tuo account al DB
 
 Per poter effettuare il login con il tuo account istituzionale è necessario aggiungere il tuo utente al DB.
 Esegui il seguente comando
