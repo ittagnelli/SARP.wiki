@@ -69,8 +69,19 @@ Per poter effettuare il login con il tuo account istituzionale è necessario agg
 Esegui il seguente comando
 
 ```bash
+node tests/add_user_login <nome.cognome@istitutoagnelli.it> Nome Cognome
 
 ```
+
+## 6 Lanciamo il progetto SARP
+
+Lanciamo il server locale di sviluppo e apriamo l'interfaccia di SARP, con il seguente comando
+
+```bash
+npm run dev
+```
+
+Dopodichè aprite il browser all'indirizzo: `http://localhost:5173/`
 
 
 Ora che avete clonato la repo, l'ambiente è configurato correttamente e tutte le dipendenze sono installate, potete iniziare a sviluppare.
