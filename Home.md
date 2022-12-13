@@ -1,4 +1,4 @@
-<h1 style="text-align: center">Benvenuto nella wiki SARP</h1>
+<h1 style="text-align: center">Benvenuto nel Wiki SARP</h1>
 
 In questa wiki puoi trovare un'introduzione generale al progetto SARP(Scuola Agnelli Resource Planning).
 
