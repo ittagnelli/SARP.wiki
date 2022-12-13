@@ -2,16 +2,22 @@
 
 In questa wiki puoi trovare un'introduzione generale al progetto SARP(Scuola Agnelli Resource Planning).
 
+# Passi per iniziare a sviluppare su SARP
+
+## Installazione dipendenze
+
 Per questo progetto sarà necessario aver installato git, nodejs ed SQLite.
 
-Ubuntu:
+Installa i tool con i seguenti comandi, in funzione del tuo  OS:
 
+Ubuntu:
 
 ```bash
 sudo apt install git sqlite3
 curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash - 
 sudo apt-get install -y nodejs
 ```
+ oppure 
 
 Fedora:
 
@@ -19,11 +25,15 @@ Fedora:
 sudo dnf install git sqlite3 nodejs
 ```
 
+oppure 
+
 Arch: 
 
 ```bash
 sudo pacman -Sy git sqlite3 nodejs
 ```
+
+ahimè oppure: 
 
 Windows 11:
 
