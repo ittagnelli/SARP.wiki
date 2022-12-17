@@ -68,4 +68,21 @@ Questo è ciò che verra loggato nel file di log di SARP
 [2022-12-17-13:58:43] ERROR: [client] - Log di livello ERROR da codice client
 ```
 
+### Come loggare il contenuto di un oggetto
+I metodi di logger accettano una stringa, pertanto non è direttamente possibile passare un oggetto.
+Al fine di fare il log di un oggetto dobbiamo procedere nel seguente modo:
+
+```js
+let oggetto = {nome: 'Antonio', cognome: 'Mancuso'};
+logger.debug(`Ecco l'oggetto utente ${JSON.stringify(oggetto)}`);
+```
+
+Ciò genererà il seguente log:
+
+```bash
+[2022-12-17-16:23:56] DEBUG: [client] - Ecco l'oggetto utente {"nome":"Antonio","cognome":"Mancuso"}
+```
+
+
+
 
