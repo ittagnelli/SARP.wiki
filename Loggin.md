@@ -1,11 +1,11 @@
 ## Loggin
-Dalla versione 0.3.3 SARP supporta il loggin unificato.
+Dalla versione 0.4.0 SARP supporta il loggin unificato.
 In altre parole viene fornita allo svilupaptore un'unica interfaccia per effettuare il log sia lato client che lato server.
 Tutti i log sono raccolti in un file, configurabile dal file .env, sul server e il file di log viene rotato giornalmente e compresso.
 
 ***###################################################################################***
 
-***Pertanto dalla version 0.3.3 di SARP è vietato fare il commit di log sulla console con console.log()***
+***Pertanto dalla version 0.4.0 di SARP è vietato fare il commit di log sulla console con console.log()***
 
 ***###################################################################################***
 
