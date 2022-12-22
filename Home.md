@@ -73,7 +73,14 @@ node tests/add_user_login <nome.cognome@istitutoagnelli.it> Nome Cognome
 
 ```
 
-## 6 Lanciamo il progetto SARP
+## 6 Creiamo le directory per il logging e auditing
+
+```bash
+mkdir log
+mkdir audit
+```
+
+## 7 Lanciamo il progetto SARP
 
 Lanciamo il server locale di sviluppo e apriamo l'interfaccia di SARP, con il seguente comando
 
