@@ -45,7 +45,8 @@ npx prisma generate
 export PORT=3000
 export ORIGIN=https://localhost:5173
 ```
-20. far partire SARP
+20. copiare il contenuto di SARP_buil in SARP_runtime
+21. far partire SARP
 ```bash
 node index.js
 ```
