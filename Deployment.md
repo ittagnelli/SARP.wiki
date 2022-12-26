@@ -20,7 +20,7 @@ cp localhost.key /etc/ssl/private/
 5. installare i file di config di NGINX prendendoli dalla directory utils/nginx/config
 6. creare un symlink al file desiderato (.sarp per produzione, .maintenance per la manutenzione)
 7. creare un gruppo SARP (groupadd SARP)
-8. creare un utente SARP (useradd -m -g SARP -g www-data)
+8. creare un utente SARP (useradd -m -g SARP -G www-data SARP)
 9. in /home/SARP creare una directory SARP_runtime
 10. creare in SARP_runtime le directory log e audit
 11. copiare il file SARP.DB in SARP_runtime
