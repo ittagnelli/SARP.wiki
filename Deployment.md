@@ -27,20 +27,21 @@ cp localhost.key /etc/ssl/private/
 12. creare la directory static e copiare le directory faq e changelog dallo sviluppo
 13. copiare il file schema.prisma
 14. copiare il file package.json
-15. installare le dipendenze
+15. copiare il file .env
+16. installare le dipendenze
 ```bash
 npm i
 ```
-16. creare il prisma client
+17. creare il prisma client
 ```bash
 npx prisma generate
 ```
-17. aggiungere al .bashrc di SARP
+18. aggiungere al .bashrc di SARP
 ```bash
 export PORT=3000
 export ORIGIN=https://localhost:5173
 ```
-18. far partire SARP
+19. far partire SARP
 ```bash
 node index.js
 ```
