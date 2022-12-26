@@ -46,7 +46,8 @@ export PORT=3000
 export ORIGIN=https://localhost:5173
 ```
 20. copiare il contenuto di SARP_buil in SARP_runtime
-21. far partire SARP
+21. copiare il file SARP_runtime/client/maintenance/index.html in /var/www/html 
+22. far partire SARP
 ```bash
 node index.js
 ```
