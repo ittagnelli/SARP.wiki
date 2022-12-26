@@ -21,27 +21,31 @@ cp localhost.key /etc/ssl/private/
 6. creare un symlink al file desiderato (.sarp per produzione, .maintenance per la manutenzione)
 7. creare un gruppo SARP (groupadd SARP)
 8. creare un utente SARP (useradd -m -g SARP -G www-data SARP)
-9. in /home/SARP creare una directory SARP_runtime
-10. creare in SARP_runtime le directory log e audit
-11. copiare il file SARP.DB in SARP_runtime
-12. creare la directory static e copiare le directory faq e changelog dallo sviluppo
-13. copiare il file schema.prisma
-14. copiare il file package.json
-15. copiare il file .env
-16. installare le dipendenze
+9. cambiare utente
+```bash
+su - SARP
+```
+10. in /home/SARP creare una directory SARP_runtime
+11. creare in SARP_runtime le directory log e audit
+12. copiare il file SARP.DB in SARP_runtime
+13. creare la directory static e copiare le directory faq e changelog dallo sviluppo
+14. copiare il file schema.prisma
+15. copiare il file package.json
+16. copiare il file .env
+17. installare le dipendenze
 ```bash
 npm i
 ```
-17. creare il prisma client
+18. creare il prisma client
 ```bash
 npx prisma generate
 ```
-18. aggiungere al .bashrc di SARP
+19. aggiungere al .bashrc di SARP
 ```bash
 export PORT=3000
 export ORIGIN=https://localhost:5173
 ```
-19. far partire SARP
+20. far partire SARP
 ```bash
 node index.js
 ```
