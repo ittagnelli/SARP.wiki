@@ -35,3 +35,13 @@ npm i
 ```bash
 npx prisma generate
 ```
+17. aggiungere al .bashrc di SARP
+```bash
+export PORT=3000
+export ORIGIN=https://localhost:5173
+```
+18. far partire SARP
+```bash
+node index.js
+```
+
