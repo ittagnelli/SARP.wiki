@@ -60,7 +60,7 @@ E' necessario creare alcuni utenti nel DB e la tabella dei ruoli.
 Per far ciò puoi usare uno script scpecifico ed eseguire il seguente comando
 
 ```bash
-node tests/fill_DB.js
+node utils/scripts/fill_DB.js
 ```
 
 ## 5 Aggiungi il tuo account al DB
@@ -69,7 +69,7 @@ Per poter effettuare il login con il tuo account istituzionale è necessario agg
 Esegui il seguente comando
 
 ```bash
-node tests/add_user_login <nome.cognome@istitutoagnelli.it> Nome Cognome
+node utils/scripts/add_user_login <nome.cognome@istitutoagnelli.it> Nome Cognome
 
 ```
 
