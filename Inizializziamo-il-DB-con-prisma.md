@@ -16,7 +16,7 @@ Ora che abbiamo il nostro DB aggiornato dobbiamo riempirlo con degli utenti.
 Quindi creaimo dei tipi di utente e dei ruoli attraverso il seguente comando:
 
 ```bash
-node tests/fill_DB.js
+npx prisma db seed
 ```
 
 Questo comando crea 3 tipi di utente: "STUDENTE", "DOCENTE", "PRESIDE" e 3 ruoli: "ADMIN", "READER", "WRITER".
