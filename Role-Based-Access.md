@@ -71,16 +71,13 @@ menu_utenti:
 
 ```js
 //file: nav_menu.svelte
- 
-import { RBAC } from '../../../js/rbac';
-import { user_ruolo } from '../../../js/helper';
+
+import { user_ruolo, has_grant } from '../../../js/helper';
 import { page } from '$app/stores';
 
-
-let firewall = new RBAC();
 let ruolo = user_ruolo($page.data);
 
-{#if resource && firewall.grant(ruolo, 'view', resource)}
+{#if resource && has_grant(ruolo, 'view', resource)}
     <li class="nav-item dropdown">
     	    <a
 		    class="nav-link dropdown-toggle"
