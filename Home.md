@@ -56,17 +56,17 @@ npx prisma db push
 
 ## 4 Creazione utenti e ruoli nel DB
 
-E' necessario creare alcuni utenti nel DB e la tabella dei ruoli.
+E' necessario creare alcuni utenti nel DB e la tabella dei ruoli e dei tipi
 Per far ciò puoi usare uno script scpecifico ed eseguire il seguente comando
 
 ```bash
-node utils/scripts/fill_DB.js
+npx prisma db seed
 ```
 
 ## 5 Aggiungi il tuo account al DB
 
 Per poter effettuare il login con il tuo account istituzionale è necessario aggiungere il tuo utente al DB.
-Esegui il seguente comando
+Se il tuo account non è gia presente nel DB, puoi crearlo eseguend il seguente comando
 
 ```bash
 node utils/scripts/add_user_login <nome.cognome@istitutoagnelli.it> Nome Cognome
