@@ -28,7 +28,9 @@ LAST UPDATE: 20/01/23
 # Esecuzione manuale dei test
 
 utils/security/directory_traversal.sh HOST -> Avvia il test del directory traversal
+
 utils/security/unuthorized_exploit.py HOST -> Avvia il test per testare la protezione delle route
+
 utils/security/xss/all.sh HOST -> Avvia il test XSS per alcuni endpoints
 
 # Esecuzione automatica dei test
