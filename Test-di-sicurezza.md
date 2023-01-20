@@ -24,6 +24,7 @@ LAST UPDATE: 20/01/23
 | XSS      |  Fallito([Issue #43](https://github.com/ittagnelli/SARP/issues/43)) |
 | Dirb     |   Passato   |
 | Unauthorized | Passato |
+| CSRF policy  | Non funzionante   |
 
 # Esecuzione manuale dei test
 
@@ -37,3 +38,19 @@ utils/security/xss/all.sh HOST -> Avvia il test XSS per alcuni endpoints
 
 TODO
 
+# Protezioni utilizzate
+
+Sveltekit: 
+
+- CSP policy
+- CSRF policy(non funzionante)
+- Protezione delle route per gli utenti non loggati
+
+[Nginx custom](https://github.com/theraw/The-World-Is-Yours) con le seguenti features:
+
+- GeoIP blocking(non implementato ancora)
+- Anti-DDoS con blocco dell'ip in iptables
+- Bot detection
+- Directory traversal protection
+- Anti Remote file inclusion
+- Log degli attacchi
