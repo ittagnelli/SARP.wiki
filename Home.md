@@ -17,6 +17,15 @@ echo "deb [signed-by=/etc/apt/keyrings/nodesource.gpg] https://deb.nodesource.co
 sudo apt-get update && sudo apt-get install nodejs -y
 ```
  
+Se tutto è andato a buon fine ora nodeJS e npm sono disponibili. Verifica le versioni con i seguenti comandi
+
+```bash
+$ node --version
+v20.11.0
+
+$ npm --version
+10.2.4
+```
 
 ## 1 Installazione dipendenze
 
