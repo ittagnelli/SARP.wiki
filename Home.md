@@ -66,6 +66,8 @@ Se il tuo account non è gia presente nel DB, puoi crearlo eseguend il seguente 
 ```bash
 $ cd SARP/utils/scripts
 $ node add_user_login <nome.cognome@istitutoagnelli.it> Nome Cognome
+
+Aggiungo l'utente richiesto al DB
 ```
 
 ## 5 Lanciamo il progetto SARP
