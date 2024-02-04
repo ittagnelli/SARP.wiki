@@ -13,6 +13,7 @@ Installa i tool con i seguenti comandi, in funzione del tuo  OS:
 Ubuntu:
 
 ```bash
+sudo apt update
 sudo apt install git sqlite3 curl
 wget -O /tmp/node18.tar.xz https://nodejs.org/dist/v18.12.1/node-v18.12.1-linux-x64.tar.xz
 tar xJvf /tmp/node18.tar.xz -C /tmp
