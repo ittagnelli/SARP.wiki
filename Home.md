@@ -45,9 +45,9 @@ $ npm --version
 Per iniziare clona il repository ed installa le dipendenze del progetto con il seguente comando:
 
 ```bash
-git clone https://github.com/ittagnelli/SARP.git # Clona la repo in SARP
-cd SARP
-npm i # Installa le dipendenze
+$ git clone https://github.com/ittagnelli/SARP.git # Clona la repo in SARP
+$ cd SARP
+$ npm ci # Installa le dipendenze
 ```
 
 ## 3 Copia del DB
@@ -64,24 +64,16 @@ Per poter effettuare il login con il tuo account istituzionale è necessario agg
 Se il tuo account non è gia presente nel DB, puoi crearlo eseguend il seguente comando
 
 ```bash
-node utils/scripts/add_user_login <nome.cognome@istitutoagnelli.it> Nome Cognome
-
+$ cd SARP/utils/scripts
+$ node add_user_login <nome.cognome@istitutoagnelli.it> Nome Cognome
 ```
 
-## 5 Creiamo le directory per il logging e auditing
-
-E' necessario creare
-```bash
-mkdir log
-mkdir audit
-```
-
-## 7 Lanciamo il progetto SARP
+## 5 Lanciamo il progetto SARP
 
 Lanciamo il server locale di sviluppo e apriamo l'interfaccia di SARP, con il seguente comando
 
 ```bash
-npm run dev
+$ npm run dev
 ```
 
 Dopodichè aprite il browser all'indirizzo: `http://localhost:5173/`
