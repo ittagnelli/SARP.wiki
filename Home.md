@@ -4,17 +4,29 @@ In questa wiki puoi trovare un'introduzione generale al progetto SARP(Scuola Agn
 
 # Passi per iniziare a sviluppare su SARP
 
-## 0 Rimozione vecchio nodejs e installazione versione aggiornata
-
+## 0 Rimozione vecchio nodejs
 Per prima cosa è necessario rimuovere le vecchie versioni di nodejs eventualmente presenti sul proprio sistema
 
 ```bash
 sudo apt purge nodejs
-sudo apt-get update && sudo apt-get install -y ca-certificates curl gnupg
-curl -fsSL https://deb.nodesource.com/gpgkey/nodesource-repo.gpg.key | sudo gpg --dearmor -o /etc/apt/keyrings/nodesource.gpg
-NODE_MAJOR=20
-echo "deb [signed-by=/etc/apt/keyrings/nodesource.gpg] https://deb.nodesource.com/node_$NODE_MAJOR.x nodistro main" | sudo tee /etc/apt/sources.list.d/nodesource.list
-sudo apt-get update && sudo apt-get install nodejs -y
+```
+
+## 1 Installazione dipendenze
+
+Per questo progetto sarà necessario aver installato git, nodejs, SQLite.
+
+Installa i tool con i seguenti comandi:
+
+
+Ubuntu:
+
+```bash
+$ sudo apt-get update
+$ sudo apt-get install -y ca-certificates curl gnupg git sqlite3
+$ curl -fsSL https://deb.nodesource.com/gpgkey/nodesource-repo.gpg.key | sudo gpg --dearmor -o /etc/apt/keyrings/nodesource.gpg
+$ NODE_MAJOR=20
+$echo "deb [signed-by=/etc/apt/keyrings/nodesource.gpg] https://deb.nodesource.com/node_$NODE_MAJOR.x nodistro main" | sudo tee /etc/apt/sources.list.d/nodesource.list
+$ sudo apt-get update && sudo apt-get install nodejs -y
 ```
  
 Se tutto è andato a buon fine ora nodeJS e npm sono disponibili. Verifica le versioni con i seguenti comandi
@@ -26,39 +38,6 @@ v20.11.0
 $ npm --version
 10.2.4
 ```
-
-## 1 Installazione dipendenze
-
-Per questo progetto sarà necessario aver installato git, nodejs ed SQLite.
-
-Installa i tool con i seguenti comandi, in funzione del tuo  OS:
-
-Ubuntu:
-
-```bash
-sudo apt update
-sudo apt install git sqlite3 curl
-wget -O /tmp/node18.tar.xz https://nodejs.org/dist/v18.12.1/node-v18.12.1-linux-x64.tar.xz
-tar xJvf /tmp/node18.tar.xz -C /tmp
-sudo cp -Rv /tmp/node-v18.12.1-linux-x64/* /usr/
-sudo npm i -g npm@latest
-```
-
-Se tutto è andato bene dovreste avere installato node e npm.
-Verificate con il seguente comando
-
-```bash
-node --version //v18.12.1 o simile
-npm --version // 9.2.0 o simile
-
-
-ahimè oppure Windows 11:
-
-```powershell
-winget install -e --id OpenJS.NodeJS
-winget install -e --id Git.Git
-```
-SQLite lo potete scaricare da [qui](https://www.sqlite.org/2022/sqlite-tools-win32-x86-3400000.zip)
 
 ## 2 Clone del repository SARP
 
