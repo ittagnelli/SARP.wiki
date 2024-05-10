@@ -58,16 +58,10 @@ Richiedi una copia del DB (SARP.db) al docente e copialo nella directory prisma
 $ cp SARP.db SARP/prisma
 ```
 
-## 4 Aggiungi il tuo account al DB
-
-Per poter effettuare il login con il tuo account istituzionale è necessario aggiungere il tuo utente al DB.
-Se il tuo account non è gia presente nel DB, puoi crearlo eseguend il seguente comando
+## 4 Genera il client prisma
 
 ```bash
-$ cd SARP/utils/scripts
-$ node add_user_login <nome.cognome@istitutoagnelli.it> Nome Cognome
-
-Aggiungo l'utente richiesto al DB
+$ npx prisma generate
 ```
 
 ## 5 Lanciamo il progetto SARP
